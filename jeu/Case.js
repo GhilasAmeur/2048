@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+
 import { View, Text, StyleSheet } from "react-native";
 
 export const Case = ({ valeur }) => {
@@ -24,7 +24,7 @@ export const Case = ({ valeur }) => {
 
    
     <View style={[styles.case, {backgroundColor : bgColor}]}>
-{valeur !== 0 && <Text style={[styles. chiffre, {color : textBgColor}]}>{valeur}</Text>}
+    {valeur !== 0 && <Text style={[styles.chiffre, {color : textBgColor}]}>{valeur}</Text>}
      
     </View>
   );
@@ -33,17 +33,18 @@ export const Case = ({ valeur }) => {
 const styles = StyleSheet.create({
 case : {
 
-    height : 80,
-    width : 80,
-    margin : 4,
+    height : 100,
+    width : 100,
+    margin : 2,
     justifyContent : 'center',
     alignItems : 'center',
+    borderRadius : "10%"
         
 },
 chiffre : {
-fontSize : 30,
+fontSize : 35,
 fontWeight:'bold',
-color : '#f1dedeff'
+
 
 }
 })
